@@ -1,0 +1,8 @@
+C:\Users\dancr\OneDrive\Área de Trabalho\newton-documentacao-main\BibliotecaApi\obj\Debug\net10.0\BibliotecaApi.csproj.AssemblyReference.cache
+C:\Users\dancr\OneDrive\Área de Trabalho\newton-documentacao-main\BibliotecaApi\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\dancr\OneDrive\Área de Trabalho\newton-documentacao-main\BibliotecaApi\obj\Debug\net10.0\BibliotecaApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dancr\OneDrive\Área de Trabalho\newton-documentacao-main\BibliotecaApi\obj\Debug\net10.0\BibliotecaApi.AssemblyInfoInputs.cache
+C:\Users\dancr\OneDrive\Área de Trabalho\newton-documentacao-main\BibliotecaApi\obj\Debug\net10.0\BibliotecaApi.AssemblyInfo.cs
+C:\Users\dancr\OneDrive\Área de Trabalho\newton-documentacao-main\BibliotecaApi\obj\Debug\net10.0\BibliotecaApi.csproj.CoreCompileInputs.cache
+C:\Users\dancr\OneDrive\Área de Trabalho\newton-documentacao-main\BibliotecaApi\obj\Debug\net10.0\BibliotecaApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\dancr\OneDrive\Área de Trabalho\newton-documentacao-main\BibliotecaApi\obj\Debug\net10.0\BibliotecaApi.MvcApplicationPartsAssemblyInfo.cache
